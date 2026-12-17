@@ -20,8 +20,6 @@ Hoje sou estagiário de back-end na **GFT** e estou no 4º ano de **Engenharia d
 
 Fora do trabalho, faço jogos. Já mexi com Unity e Unreal e agora tô na Godot.
 
-<sub>Certificado: <a href="https://hermes.dio.me/certificates/D3BYB0ND.pdf">GFT Start #7 – Java (DIO)</a></sub>
-
 <br />
 
 <picture>
@@ -34,6 +32,18 @@ Fora do trabalho, faço jogos. Já mexi com Unity e Unreal e agora tô na Godot.
   <a href="https://github.com/MatheusCosta616/orbitalwatch-sdtcc"><img src="assets/projetos/orbitalwatch.svg" alt="OrbitalWatch: monitora queimadas com dados de satélite da NASA. Python, FastAPI, Azure." width="49%" /></a>
   <a href="https://github.com/MatheusCosta616/TrendLensAPI"><img src="assets/projetos/trendlens.svg" alt="TrendLens API: carteira de investimentos com análise de sentimento de notícias. Django, Keycloak, RabbitMQ." width="49%" /></a>
   <a href="https://github.com/MatheusCosta616/WiseBuddy"><img src="assets/projetos/wisebuddy.svg" alt="WiseBuddy: API de serviços financeiros. Java 17, Spring Boot." width="49%" /></a>
+</p>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/certificados.svg" />
+  <img src="assets/titles/certificados-light.svg" alt="Certificações" width="100%" />
+</picture>
+
+<p>
+  <a href="assets/certificados/aws-cloud-practitioner.pdf"><img src="assets/certificados/aws-ccp.svg" alt="AWS Certified Cloud Practitioner, emitida em março de 2026, válida até março de 2029" width="49%" /></a>
+  <a href="https://hermes.dio.me/certificates/D3BYB0ND.pdf"><img src="assets/certificados/gft-start.svg" alt="Bootcamp GFT Start #7 Java, DIO" width="49%" /></a>
 </p>
 
 <br />
