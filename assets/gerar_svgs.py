@@ -94,7 +94,7 @@ orbit = f'''
 <g><circle cx="{ox - 166}" cy="{oy}" r="4" fill="{ACC2}"/>
   <animateTransform attributeName="transform" type="rotate" from="0 {ox} {oy}" to="360 {ox} {oy}" dur="26s" repeatCount="indefinite"/></g>
 '''
-meta = "Engenharia de Software na FIAP   ·   Back-end na GFT   ·   São Paulo"
+meta = "Engenharia de Software na FIAP   ·   Back-end na GFT   ·   AWS Certified Cloud Practitioner"
 header = f'''
 <defs>
   <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="{ACC2}" stop-opacity="0.35"/><stop offset="1" stop-color="{ACC2}" stop-opacity="0"/></radialGradient>
@@ -170,3 +170,28 @@ card("trendlens", "TrendLens API", "Carteira de investimentos que lê o sentimen
 card("wisebuddy", "WiseBuddy", "API de serviços financeiros: planos, contratos, pagamentos, suitability e recomendações.",
      ["Java 17", "Spring Boot", "JPA", "Swagger", "React Native"], "Challenge XP · API + app mobile")
 print("ok")
+
+# ---------------- CERTIFICADOS ----------------
+def cert(slug, kicker, name, issuer, dates, color):
+    w, h = 640, 230
+    pad = 40
+    body = f'<rect x="0.75" y="0.75" width="{w-1.5}" height="{h-1.5}" rx="18" fill="{SURF}" stroke="{LINE}" stroke-width="1.5"/>'
+    # selo: hexágono com check
+    cx, cy, r = w - pad - 34, 76, 34
+    import math
+    pts = " ".join(f"{cx + r*math.cos(math.radians(60*k-90)):.1f},{cy + r*math.sin(math.radians(60*k-90)):.1f}" for k in range(6))
+    body += f'<polygon points="{pts}" fill="none" stroke="{color}" stroke-width="2.5" stroke-linejoin="round"/>'
+    body += (f'<path d="M{cx-12} {cy+1} L{cx-3} {cy+10} L{cx+13} {cy-8}" stroke="{color}" stroke-width="3.2" '
+             f'fill="none" stroke-linecap="round" stroke-linejoin="round"/>')
+    body += t(MED, kicker, 17, pad, 62, color)
+    body += t(BOLD, name, 34, pad, 108, TEXT, track=-0.01)
+    body += t(REG, issuer, 20, pad, 146, MUTED)
+    body += f'<rect x="{pad}" y="172" width="{w-2*pad}" height="1" fill="{LINE}"/>'
+    body += t(REG, dates, 16, pad, 202, MUTED)
+    save(f"assets/certificados/{slug}.svg", w, h, body, f"{name}, {issuer}. {dates}")
+
+cert("aws-ccp", "Certificação AWS", "Cloud Practitioner", "Amazon Web Services",
+     "Emitida em mar/2026  ·  válida até mar/2029", "#ff9900")
+cert("gft-start", "Bootcamp", "GFT Start #7 · Java", "DIO + GFT", "Concluído  ·  ver certificado", ACC)
+title("certificados", "Certificações")
+title("certificados", "Certificações", fg="#1c1830", line="#d8d4e6", suffix="-light")
