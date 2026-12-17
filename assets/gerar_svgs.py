@@ -94,7 +94,7 @@ orbit = f'''
 <g><circle cx="{ox - 166}" cy="{oy}" r="4" fill="{ACC2}"/>
   <animateTransform attributeName="transform" type="rotate" from="0 {ox} {oy}" to="360 {ox} {oy}" dur="26s" repeatCount="indefinite"/></g>
 '''
-meta = "Engenharia de Software na FIAP   ·   Back-end na GFT   ·   AWS Certified Cloud Practitioner"
+meta = "Engenharia de Software na FIAP   ·   Dev Júnior na GFT   ·   AWS Certified Cloud Practitioner"
 header = f'''
 <defs>
   <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="{ACC2}" stop-opacity="0.35"/><stop offset="1" stop-color="{ACC2}" stop-opacity="0"/></radialGradient>
