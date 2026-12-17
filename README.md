@@ -73,9 +73,9 @@ Fora do trabalho, faço jogos. Já mexi com Unity e Unreal e agora tô na Godot.
   <img src="assets/titles/contato-light.svg" alt="Bora conversar" width="100%" />
 </picture>
 
-<table>
-  <tr>
-    <td><img src="https://media1.tenor.com/m/gxGrBVDTqXMAAAAd/yakuza-kiryu.gif" alt="Kiryu" height="90" /></td>
-    <td>Quer trocar ideia sobre back-end, cloud ou jogos, ou tem uma vaga ou projeto pra montar junto?<br />Me chama no <a href="https://www.linkedin.com/in/matheus-costa-b7a46425b/">LinkedIn</a> ou manda um <a href="mailto:matheus.costa2616@gmail.com">e-mail</a>.</td>
-  </tr>
-</table>
+<p>
+  <img src="https://media1.tenor.com/m/gxGrBVDTqXMAAAAd/yakuza-kiryu.gif" alt="Kiryu" height="96" align="left" />
+  Quer trocar ideia sobre back-end, cloud ou jogos, ou tem uma vaga ou projeto pra montar junto?<br />
+  Me chama no <a href="https://www.linkedin.com/in/matheus-costa-b7a46425b/">LinkedIn</a> ou manda um <a href="mailto:matheus.costa2616@gmail.com">e-mail</a>.
+</p>
+<br clear="left" />
