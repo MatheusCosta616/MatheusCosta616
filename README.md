@@ -16,7 +16,7 @@
 
 Sou desenvolvedor back-end e gosto de levar a API até o fim do caminho: código, container, pipeline com checagem de segurança, deploy na nuvem e painel pra ver se tá tudo de pé.
 
-Hoje sou estagiário de back-end na **GFT** e estou no 4º ano de **Engenharia de Software na FIAP**. Antes disso, passei 8 meses como full stack na **Braxxy Software & Projetos**, com Spring Boot, Micronaut, React e Vue. A base veio do técnico em Informática para Internet na **ETEC Parque Belém**.
+Hoje sou **desenvolvedor back-end júnior na GFT**, efetivado em dezembro de 2026 depois do estágio, e estou no 4º ano de **Engenharia de Software na FIAP**. Antes disso, passei 8 meses como full stack na **Braxxy Software & Projetos**, com Spring Boot, Micronaut, React e Vue. A base veio do técnico em Informática para Internet na **ETEC Parque Belém**.
 
 Fora do trabalho, faço jogos. Já mexi com Unity e Unreal e agora tô na Godot.
 
