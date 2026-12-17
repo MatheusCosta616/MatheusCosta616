@@ -1,148 +1,81 @@
-<center></center>
+<img src="assets/header.svg" alt="Matheus Costa, desenvolvedor back-end" width="100%" />
 
-<h1 align="center">
-  <img height="60px" width="60px" src="https://i.gifer.com/origin/08/089af74235a38edcc7b433321f0a5472_w200.gif" />
-  Olá! Bem-vindo ao perfil de <span style="color:#a259ff;">MatheusCosta616</span> 👨‍💻
-</h1>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/matheus-costa-b7a46425b/">
-    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:matheus.costa2616@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.instagram.com/lukmat_76/">
-    <img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
+<p>
+  <a href="https://www.linkedin.com/in/matheus-costa-b7a46425b/"><img src="https://img.shields.io/badge/LinkedIn-13111d?style=for-the-badge&logo=linkedin&logoColor=b388ff" alt="LinkedIn" /></a>
+  <a href="mailto:matheus.costa2616@gmail.com"><img src="https://img.shields.io/badge/E--mail-13111d?style=for-the-badge&logo=gmail&logoColor=b388ff" alt="E-mail" /></a>
+  <a href="https://www.instagram.com/lukmat_76/"><img src="https://img.shields.io/badge/Instagram-13111d?style=for-the-badge&logo=instagram&logoColor=b388ff" alt="Instagram" /></a>
+  <a href="https://linktr.ee/MatheusCosta616"><img src="https://img.shields.io/badge/Linktree-13111d?style=for-the-badge&logo=linktree&logoColor=b388ff" alt="Linktree" /></a>
 </p>
 
+<br />
 
-Desenvolvedor Back-end com foco em **Spring Boot e Java**. Atuo como estagiário em desenvolvimento back-end na GFT. Já atuei na **Braxxy Software & Projetos** por 8 meses como desenvolvedor Full Stack Jr, onde atuei com tecnologias como Spring Boot (Java), Micronaut (Java), React (JavaScript), Vue.js (JavaScript) e bancos de dados relacionais (SQL).
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/sobre.svg" />
+  <img src="assets/titles/sobre-light.svg" alt="Sobre mim" width="100%" />
+</picture>
 
-Sou formado como **Técnico em Informática para Internet pela ETEC Parque Belém**, onde construí minha base. Atualmente, estou cursando **Bacharelado em Engenharia de Software pela FIAP**, além de participar constantemente de bootcamps para me manter atualizado com as tecnologias mais recentes.
-<br>
+Sou desenvolvedor back-end e gosto de levar a API até o fim do caminho: código, container, pipeline com checagem de segurança, deploy na nuvem e painel pra ver se tá tudo de pé.
 
-<h2 align="center">🎓 Bootcamps</h2>
-<table align="center">
-  <tr>
-    <th>Bootcamp</th>
-    <th>Status</th>
-    <th>Certificado</th>
-  </tr>
-  <tr>
-    <td>
-      <b>GFT Start #7 - Java (DIO)</b>
-    </td>
-    <td><span style="color: orange; font-weight: bold;">Completo</span></td>
-    <td>
-      <a href="https://hermes.dio.me/certificates/D3BYB0ND.pdf" target="_blank">
-        Ver Certificado
-      </a>
-    </td>
-  </tr>
-</table>
-<br>
-<h2 align="center">🛠️ Meu Arsenal Tecnológico</h2>
+Hoje sou estagiário de back-end na **GFT** e estou no 4º ano de **Engenharia de Software na FIAP**. Antes disso, passei 8 meses como full stack na **Braxxy Software & Projetos**, com Spring Boot, Micronaut, React e Vue. A base veio do técnico em Informática para Internet na **ETEC Parque Belém**.
 
-<table align="center">
-  <tr>
-    <th>☕ Linguagens</th>
-    <td>
-      <code>Java</code>
-      <code>JavaScript</code>
-      <code>Python</code>
-    </td>
-  </tr>
-  <tr>
-    <th>🚀 Frameworks</th>
-    <td>
-      <code>Spring Boot</code>
-      <code>Hibernate</code>
-      <code>React</code>
-      <code>Vue.js</code>
-      <code>SASS</code>
-    </td>
-  </tr>
-  <tr>
-    <th>💾 Bancos de Dados</th>
-    <td>
-      <code>MySQL</code>
-      <code>PostgreSQL</code>
-      <code>Oracle</code>
-      <code>SQL Server</code>
-    </td>
-  </tr>
-  <tr>
-    <th>📝 Controle de Versão</th>
-    <td>
-      <code>Git</code>
-      <code>GitHub</code>
-    </td>
-  </tr>
-  <tr>
-    <th>🔧 Ferramentas de Build</th>
-    <td>
-      <code>Apache Maven</code>
-    </td>
-  </tr>
-  <tr>
-    <th>⚙️ CI/CD</th>
-    <td>
-      <code>Jenkins</code>
-    </td>
-  </tr>
-  <tr>
-    <th>📚 Documentação</th>
-    <td>
-      <code>Swagger</code>
-    </td>
-  </tr>
-  <tr>
-    <th>☁️ Cloud</th>
-    <td>
-      <code>Microsoft Azure</code>
-    </td>
-  </tr>
-   <tr>
-    <th>🎮 Games</th>
-    <td>
-      <code>Unity</code>
-      <code>Unreal Engine</code>
-    </td>  
-  </tr>
-  <tr>
-    <th>💻 Sistemas Operacionais</th>
-    <td>
-      <code>Linux</code>
-      <code>Linux Mint</code>
-      <code>Windows 11</code>
-    </td>
-  </tr>
-</table>
+Fora do trabalho, faço jogos. Já mexi com Unity e Unreal e agora tô na Godot.
 
-<h2 align="center">📊 Estatísticas do GitHub</h2>
+<sub>Certificado: <a href="https://hermes.dio.me/certificates/D3BYB0ND.pdf">GFT Start #7 – Java (DIO)</a></sub>
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=MatheusCosta616&show_icons=true&theme=radical&hide_border=true" height="170"/>
-    </td>
-    <td align="left">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusCosta616&layout=compact&theme=tokyonight&title_color=00FFFF&text_color=FFFFFF&bg_color=0D1117" height="170"/>
-    </td>
-  </tr>
-</table>
+<br />
 
-<h2 align="center">🌎 Vamos Conectar & Construir!</h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/projetos.svg" />
+  <img src="assets/titles/projetos-light.svg" alt="Projetos em destaque" width="100%" />
+</picture>
 
-<p align="center">
- <div align="left">
-<img src="https://media1.tenor.com/m/gxGrBVDTqXMAAAAd/yakuza-kiryu.gif" height="90" /> 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2000&pause=1200&color=5F51B5&background=FFFFFF00&width=700&lines=public+class+HelloWorld+%7B++++;public+static+void+main(String[]+args)+%7B++++;System.out.println(%22Hello+World!%22);++++;%7D++++;%7D" alt="Java Hello World Animated Typing" />
+<p>
+  <a href="https://github.com/GS-LuzViva/luzviva-app"><img src="assets/projetos/luzviva.svg" alt="LuzViva: descobre luminárias públicas apagadas em São Paulo. FastAPI, Docker, Terraform, AWS." width="49%" /></a>
+  <a href="https://github.com/MatheusCosta616/orbitalwatch-sdtcc"><img src="assets/projetos/orbitalwatch.svg" alt="OrbitalWatch: monitora queimadas com dados de satélite da NASA. Python, FastAPI, Azure." width="49%" /></a>
+  <a href="https://github.com/MatheusCosta616/TrendLensAPI"><img src="assets/projetos/trendlens.svg" alt="TrendLens API: carteira de investimentos com análise de sentimento de notícias. Django, Keycloak, RabbitMQ." width="49%" /></a>
+  <a href="https://github.com/MatheusCosta616/WiseBuddy"><img src="assets/projetos/wisebuddy.svg" alt="WiseBuddy: API de serviços financeiros. Java 17, Spring Boot." width="49%" /></a>
 </p>
-</div>
-  <br>
-  <b>Fique à vontade para entrar em contato, colaborar ou apenas dizer olá!</b>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/stack.svg" />
+  <img src="assets/titles/stack-light.svg" alt="Ferramentas do dia a dia" width="100%" />
+</picture>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,django,cs,dotnet,js,react,vue&theme=dark&perline=10" alt="Java, Spring, Python, FastAPI, Django, C#, .NET, JavaScript, React, Vue" />
 </p>
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,terraform,githubactions,jenkins,prometheus,grafana,linux,git&theme=dark&perline=10" alt="AWS, Azure, Docker, Terraform, GitHub Actions, Jenkins, Prometheus, Grafana, Linux, Git" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,rabbitmq,maven,unity,unreal,godot&theme=dark&perline=10" alt="PostgreSQL, MySQL, RabbitMQ, Maven, Unity, Unreal, Godot" />
+</p>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/atividade.svg" />
+  <img src="assets/titles/atividade-light.svg" alt="Atividade" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusCosta616/MatheusCosta616/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MatheusCosta616/MatheusCosta616/output/github-snake.svg" />
+  <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/MatheusCosta616/MatheusCosta616/output/github-snake-dark.svg" width="100%" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titles/contato.svg" />
+  <img src="assets/titles/contato-light.svg" alt="Bora conversar" width="100%" />
+</picture>
+
+<table>
+  <tr>
+    <td><img src="https://media1.tenor.com/m/gxGrBVDTqXMAAAAd/yakuza-kiryu.gif" alt="Kiryu" height="90" /></td>
+    <td>Quer trocar ideia sobre back-end, cloud ou jogos, ou tem uma vaga ou projeto pra montar junto?<br />Me chama no <a href="https://www.linkedin.com/in/matheus-costa-b7a46425b/">LinkedIn</a> ou manda um <a href="mailto:matheus.costa2616@gmail.com">e-mail</a>.</td>
+  </tr>
+</table>
